@@ -12,6 +12,8 @@ A CI/CD pipeline will automate the steps from code commit to production deployme
 
 ---
 
+#### Reflection Questions
+
 **1. The “Why”: In your own words, what is the single most important business reason for a software team to adopt a CI/CD pipeline? Move beyond technical jargon and focus on the impact on the team and the product.**
 
 The single most important business reason for a software team to adopt a CI/CD pipeline is to deliver value to customers faster and more reliably. By automating testing, integration, and deployment, teams can reduce the time and effort required to get new features and fixes into production. This enables businesses to respond quickly to market changes, customer needs, and competitive pressures. With a CI/CD pipeline, teams can focus on writing code and delivering value, rather than manual testing and deployment. This leads to increased productivity, reduced errors, and improved quality, ultimately resulting in higher customer satisfaction and business success. By adopting CI/CD, teams can accelerate their development cycle, reduce risk, and improve overall efficiency, allowing them to stay competitive and achieve their business goals.
@@ -39,8 +41,10 @@ Additionally, GitHub Actions' seamless integration with GitHub's ecosystem and i
 
 A scenario where Jenkins' flexibility would be a significant advantage over GitHub Actions is in a complex, legacy enterprise environment with highly customized workflows and integrations. For instance, consider a financial institution with a bespoke mainframe system that requires custom deployment scripts, integration with proprietary databases, and specific security protocols.
 In this scenario Jenkins flexibility would shine due to its:
-**Unlimited customization:** Jenkins' vast plugin ecosystem (over 3,000 plugins) and support for custom scripts would allow the team to tailor the CI/CD pipeline to their specific needs.
-**Legacy system integration:** Jenkins' ability to integrate with legacy systems, such as mainframes, would be invaluable in this scenario.
+
+- [X] **Unlimited customization:** Jenkins' vast plugin ecosystem (over 3,000 plugins) and support for custom scripts would allow the team to tailor the CI/CD pipeline to their specific needs.
+- [X] **Legacy system integration:** Jenkins' ability to integrate with legacy systems, such as mainframes, would be invaluable in this scenario.
+
 While GitHub Actions excels in simplicity and cloud-native integrations, its limitations in customization might not meet the complex requirements of this legacy system. Despite the higher maintenance cost, Jenkins' flexibility would provide the necessary customization and control to manage complex workflows, making it a better choice for this specific scenario. The benefits of flexibility and customization would outweigh the added maintenance costs, ensuring the CI/CD pipeline meets the organization's unique needs.
 
 ---
